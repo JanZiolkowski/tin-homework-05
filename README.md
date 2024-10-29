@@ -13,4 +13,23 @@ Implement the requirements below. You can use pure Node.js or Express.js (recomm
 - c.	Extend requirement b. with data validation on the server side; if the data does not pass validation, an appropriate message should be displayed instead of displaying the data. At least one field should have validation rules that go beyond checking for presence (e.g. using regexp or another validation function). The form and validation rules should make sense (3 points)
 - d.	A server-side application that accepts data from a form on a static HTML page and performs some operations on it. The form should contain at least 3 fields. All of them should be used in the operation being performed. At least one field should have validation rules that go beyond checking for presence (e.g. using regexp or another validation function). The form, validation rules and the operation itself should make sense. (3 points)
 
+## Notes from tutorial
+Single-view which is dynamic is sufficient for this task. 
+Solutions Hints:
+- a.	Whenever you have a backend you have HTTP server, first of all we want to provide some static resources on this server, images, static html pages, some java script run on client side and stylesheets. 
+We have to disable client side validation, but we can reuse form done in previous task.
+- c. Form, a static, we should send data from the form to the server and then validate there.
+We can render some other page, where 
+It is recommended to have form not as a static view but also dynamic view. We can add some variables , code . MIX OF HTML ELEMENT WITH SOME CODE. THIS IS CALLED TEMPLATES. We can dynamically show data and errors.
+- d.	Show the proper errors in the form as a dynamic template.
+We can show list of entities which 
+When you sned the task, delete node_module folder., which carries all modules which is pretty big. That is why sending it is not good for Github nor Gakko
+
+For the static resources: public -> /
+
+app.js – main file
+
+Difference between ejs and html.
+We can dynamically create pages 
+
 

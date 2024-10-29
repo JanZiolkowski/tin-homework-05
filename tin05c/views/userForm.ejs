@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/stylesheets/style.css" type="text/css">
+</head>
+<body>
+    <header><%= title %></header>
+    <form method = "post" action="/addUser">
+        <label>First Name:
+        <input type="text" name="firstName">
+        <span><%= errors.firstName %></span>
+        </label>
+        <button type="submit">Save</button>
+        <span> <%= Object.keys(errors).length > 0 ? 'Form contains errors' : '' %></span>
+    </form>
+</body>
+</html>

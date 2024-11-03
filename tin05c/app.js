@@ -6,6 +6,8 @@ var logger = require('morgan');
 
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
+//import my formRouter
+var formRouter = require('./routes/form');
 
 var app = express();
 
@@ -19,14 +21,12 @@ app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
-// app.use('/', indexRouter);
+/*
+ //From tutorial
+app.use('/tutorial', usersRouter);
+*/
 
-app.use('/', usersRouter);
-
-//if app.use = all methods will be attached
-/*app.post('/addUser',(req,res)=>{
-
-});*/
+app.use('/',formRouter);
 
 //Before 404 there should be all logic
 // catch 404 and forward to error handler

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg baseProfile="tiny" height="150" version="1.2" width="500" xmlns="http://www.w3.org/2000/svg" ><defs><linearGradient id="oceanGradient" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#00BFFF" /><stop offset="1" stop-color="#87CEFA" /></linearGradient></defs><text fill="url(#oceanGradient)" font-size="80px" font-weight="bold" text-anchor="middle" x="250" y="125">EpiDemical</text></svg>

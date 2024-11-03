@@ -32,4 +32,10 @@ app.js – main file
 Difference between ejs and html.
 We can dynamically create pages 
 
+## Useful links:
+1. [EJS framework site](https://ejs.co/)
+2. [Express framework site](https://expressjs.com/)
+3. [What is nmp?](https://www.w3schools.com/nodejs/nodejs_npm.asp)
+4. [What express uses to match path urls to regexes](https://www.npmjs.com/package/path-to-regexp)
+
 

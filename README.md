@@ -41,4 +41,7 @@ We can dynamically create pages
 6. [Whole tutorial playlist about Node.js/Express for begginers](https://youtube.com/playlist?list=PLvTjg4siRgU0Ckbwz-cQsvybFY-ODoKeG&si=8toAXlZQBa99s_iH)
 7. [EJS only tutorial playlist](https://youtube.com/playlist?list=PL7sCSgsRZ-slYARh3YJIqPGZqtGVqZRGt&si=dREB7t_wOIWV5pOg)
 
+## CSS elements links:
+1. [Customize Scrollbars](https://www.w3schools.com/howto/howto_css_custom_scrollbar.asp)
+
 

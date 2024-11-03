@@ -3,6 +3,8 @@ var router = express.Router();
 
 const formController = require('../controllers/formController');
 
-router.get('/',formController.showForm);
+router.get('/',formController.showInitialForm);
+
+router.post('/',formController.showForm);
 
 module.exports = router;

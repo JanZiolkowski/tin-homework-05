@@ -7,10 +7,10 @@
 </head>
 <body>
     <header><%= title %></header>
-    <form method = "post" action="/addUser">
+    <form method = "post" action="/tutorial/addUser">
         <label>First Name:
         <input type="text" name="firstName">
-        <span><%= errors.firstName %></span>
+        <span> </span>
         </label>
         <button type="submit">Save</button>
         <span> <%= Object.keys(errors).length > 0 ? 'Form contains errors' : '' %></span>

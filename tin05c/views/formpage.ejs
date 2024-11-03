@@ -6,8 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="stylesheets/formstyle.css">
     <link rel="stylesheet" href="stylesheets/scrollbar.css">
-<!--    <script async src="validation.js" type="application/javascript"></script>-->
-    <title>Sing in to EpiPred</title>
+    <title><%= title %></title>
 </head>
 
 <body>
@@ -15,31 +14,53 @@
     <img src="/images/EpiPred_Icon.svg" alt="Epi-Pred">
 </header>
 <main>
-    <form novalidate>
+    <form novalidate method="post" action="/" >
         <label for="email">Email:</label>
-        <input type="email"  name="email" id="email" placeholder="Provide your email">
-        <span id="email_error" class="error-display" ></span>
+        <input type="email"  name="email" id="email" placeholder="Provide your email" value="<%= credentials.email %>">
+        <span class="error-display" ><%= errors.email %></span>
         <label for="name">Name:</label>
-        <input type="text" name="name" id="name" placeholder="Name">
-        <span id="name_error" class="error-display"></span>
+        <input type="text" name="name" id="name" placeholder="Name" value="<%= credentials.name %>">
+        <span class="error-display"><%= errors.name %></span>
         <label for="surname" >Surname:</label>
-        <input type="text" name="surname" id="surname" placeholder="Surname">
-        <span id="surname_error" class="error-display"></span>
+        <input type="text" name="surname" id="surname" placeholder="Surname" value="<%= credentials.surname %>">
+        <span class="error-display"><%= errors.surname %></span>
         <label for="type_of_user">Medical type of user:</label>
         <select name="type_of_user" id="type_of_user">
             <option value="nurse">Nurse</option>
             <option value="doctor">Doctor</option>
+            <option disabled selected value >Select an option</option>
         </select>
-        <span id="type_of_user_error" class="error-display"></span>
+        <span id="type_of_user_error" class="error-display"><%= errors.type_of_user %></span>
         <label for="initial_password">New Password:</label>
         <input type="password" name="initial_password" id="initial_password" placeholder="Password">
-        <span id="initial_password_error" class="error-display"></span>
+        <span class="error-display"><%= errors.initial_password %></span>
         <label for="repeat_password">Repeat Password:</label>
         <input type="password" name="repeat_password" id="repeat_password" placeholder="Repeat Password">
-        <span id="repeat_password_error" class="error-display"></span>
+        <span class="error-display"><%= errors.repeat_password %></span>
         <button name="input" type="submit" id="send">Send</button>
-        <span id="summary_error" class="error-display"></span>
+        <span id="summary_error" class="error-display"><%= Object.keys(errors).length > 0 ? 'Form contains errors' : '' %></span>
     </form>
+    <% if (Object.keys(errors).length < 1 && Object.keys(credentials).length > 1) { %>
+    <table>
+        <thead>
+
+            <th colspan="2"><%= Object.keys(errors).length < 1 && Object.keys(credentials).length > 1 ? "Your Account's Credentials" : "" %></th>
+        </thead>
+        <tbody>
+        <% for (var key in credentials) { %>
+            <tr>
+                <td class="key-table">
+                    <%= key %>
+                </td>
+                <td class="value-table">
+                    <%= credentials[key] %>
+                </td>
+            </tr>
+        <% }%>
+        </tbody>
+    </table>
+    <% } %>
+
 </main>
 <footer>
     <p>Copyright © Jan Ziółkowski All Rights Reserved</p>

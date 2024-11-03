@@ -2,7 +2,7 @@ body{
     overflow: auto; /* Adds scroll bar for the page*/
     min-height: 98vh; /*Why i need my view height to be 98 not to have a scroll bar?*/
     display: grid;
-    grid-template-rows: auto 5fr auto;
+    grid-template-rows: auto 1fr auto  ;
     background: linear-gradient(180deg,#EAF2FE,lightblue);
     font-family: 'Courier New', Courier, monospace;
     font-size: 14px;
@@ -66,6 +66,24 @@ footer{
     font-size: 1.1em;
     color: whitesmoke;
     margin-bottom: 1vh;
+}
+
+table,th,td{
+    color: whitesmoke;
+    background-color: darkcyan;
+    border: 1px solid;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.key-table{
+    text-transform: capitalize;
+    text-decoration-color: red;
+}
+.value-table{
+    
+}
+table{
+    height: 90%;
 }
 
 .current-error{

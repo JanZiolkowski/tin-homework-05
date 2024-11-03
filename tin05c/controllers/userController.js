@@ -4,7 +4,7 @@ exports.showAddUserForm = (req, res) => {
 
 
 exports.addUser = (req,res) => {
-    console.log("/addUser");
+    console.log("/tutorial/addUser");
     const {firstName, lastName} = req.body //You can reconstruct many objects from the request!
     //const firstName = req.body.firstName alternative
     console.log(`firstName" ${firstName}`);

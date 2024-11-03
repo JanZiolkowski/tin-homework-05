@@ -1,0 +1,79 @@
+body{
+    overflow: auto; /* Adds scroll bar for the page*/
+    min-height: 98vh; /*Why i need my view height to be 98 not to have a scroll bar?*/
+    display: grid;
+    grid-template-rows: auto 5fr auto;
+    background: linear-gradient(180deg,#EAF2FE,lightblue);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    color: rgb(67, 0, 0);
+    text-align: center;
+    justify-items: center;
+
+}
+header{
+    padding-top: 5px;
+    padding-bottom: 1vw;
+    text-align: center;
+    height: 10em;
+
+}
+header>img{
+    width: auto;
+    height: 100%;
+}
+main{
+    display: grid;
+    justify-content: center; /*This property makes it, so that elements of grid layout are in the center*/
+    grid-template-columns: auto auto auto;
+}
+
+form{
+    grid-column: 2/3; /*Ensures that form element is in the middle*/
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center; /*maybe baseline*/
+}
+label{
+    margin-bottom: 5px;
+    font-size: 1.4rem;
+}
+input, select {
+    padding: 10px 20px;
+    text-align: center;
+    font-size: 1.02rem;
+}
+
+button {
+    margin: 10px;
+    padding: 5px 30px;
+    border-radius: 15px;
+    font-size: 1.5rem;
+    cursor:pointer;
+    background-color: lightcyan;
+}
+
+button:hover {
+    background-color: lightblue;
+}
+
+footer{
+    text-align: center;
+    width: 50%;
+    border-radius: 55em;
+    background-color: #00d4ff;
+    font-size: 1.1em;
+    color: whitesmoke;
+    margin-bottom: 1vh;
+}
+
+.current-error{
+    border-color: red;
+}
+
+span.error-display{
+    color: darkred;
+    font-weight: bold;
+    padding: 5px;
+}

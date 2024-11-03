@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheets/formstyle.css">
+<!--    <script async src="validation.js" type="application/javascript"></script>-->
+    <title>Sing in to EpiPred</title>
+</head>
+
+<body>
+<header>
+    <img src="/images/EpiPred_Icon.svg" alt="Epi-Pred">
+</header>
+<main>
+    <form novalidate>
+        <label for="email">Email:</label>
+        <input type="email"  name="email" id="email" placeholder="Provide your email">
+        <span id="email_error" class="error-display" ></span>
+        <label for="name">Name:</label>
+        <input type="text" name="name" id="name" placeholder="Name">
+        <span id="name_error" class="error-display"></span>
+        <label for="surname" >Surname:</label>
+        <input type="text" name="surname" id="surname" placeholder="Surname">
+        <span id="surname_error" class="error-display"></span>
+        <label for="type_of_user">Medical type of user:</label>
+        <select name="type_of_user" id="type_of_user">
+            <option value="nurse">Nurse</option>
+            <option value="doctor">Doctor</option>
+        </select>
+        <span id="type_of_user_error" class="error-display"></span>
+        <label for="initial_password">New Password:</label>
+        <input type="password" name="initial_password" id="initial_password" placeholder="Password">
+        <span id="initial_password_error" class="error-display"></span>
+        <label for="repeat_password">Repeat Password:</label>
+        <input type="password" name="repeat_password" id="repeat_password" placeholder="Repeat Password">
+        <span id="repeat_password_error" class="error-display"></span>
+        <button name="input" type="submit" id="send">Send</button>
+        <span id="summary_error" class="error-display"></span>
+    </form>
+</main>
+<footer>
+    <p>Copyright © Jan Ziółkowski All Rights Reserved</p>
+</footer>
+</body>
+
+</html>

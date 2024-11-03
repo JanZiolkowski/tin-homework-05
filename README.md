@@ -37,5 +37,8 @@ We can dynamically create pages
 2. [Express framework site](https://expressjs.com/)
 3. [What is nmp?](https://www.w3schools.com/nodejs/nodejs_npm.asp)
 4. [What express uses to match path urls to regexes](https://www.npmjs.com/package/path-to-regexp)
+5. [Youtube tutorial about EJS](https://youtu.be/VM-2xSaDxJc?si=DmHyghYTrFTzn9Nw)
+6. [Whole tutorial playlist about Node.js/Express for begginers](https://youtube.com/playlist?list=PLvTjg4siRgU0Ckbwz-cQsvybFY-ODoKeG&si=8toAXlZQBa99s_iH)
+7. [EJS only tutorial playlist](https://youtube.com/playlist?list=PL7sCSgsRZ-slYARh3YJIqPGZqtGVqZRGt&si=dREB7t_wOIWV5pOg)
 
 

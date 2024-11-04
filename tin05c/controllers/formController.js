@@ -23,25 +23,25 @@ const showForm = (req,res) => {
     if(!validate_email(email)){
         errors['email']="Please provide email in proper format!";
     }else{
-        credentials['email']=email;
+        credentials['Email']=email;
     }
 
     if(!validate_names(name)){
         errors['name']="Please provide first name starting with capital letter!"
     }else{
-        credentials['name']=name;
+        credentials['Name']=name;
     }
 
     if(!validate_names(surname)){
         errors['surname']="Please provide surname starting with capital letter!"
     }else{
-        credentials['surname']=surname;
+        credentials['Surname']=surname;
     }
     console.log(!type_of_user!=="nurse")
     if("nurse" !== type_of_user && "doctor" !== type_of_user){
         errors['type_of_user']="Please select Nurse or Doctor option!"
     }else{
-        credentials['type_of_user']=type_of_user;
+        credentials['Type of user']=type_of_user.charAt(0).toUpperCase() + type_of_user.slice(1,); //Here I format my type of user for credentials
     }
 
     if(!validate_password(initial_password)) {
@@ -50,7 +50,7 @@ const showForm = (req,res) => {
         if (initial_password !== repeat_password) {
             errors['repeat_password'] = "Please repeat password properly, so it is the same one!"
         }else{
-            credentials['password'] = "Proper Password!";
+            credentials['Password'] = "Proper Password!";
         }
 
     }

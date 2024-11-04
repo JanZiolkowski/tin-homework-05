@@ -76,11 +76,10 @@ table,th,td{
     padding-right: 10px;
 }
 .key-table{
-    text-transform: capitalize;
     text-decoration-color: red;
 }
 .value-table{
-    
+
 }
 table{
     height: 90%;

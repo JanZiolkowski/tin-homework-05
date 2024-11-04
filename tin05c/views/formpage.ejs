@@ -16,29 +16,29 @@
 <main>
     <form novalidate method="post" action="/" >
         <label for="email">Email:</label>
-        <input type="email"  name="email" id="email" placeholder="Provide your email" value="<%= credentials.email %>">
+        <input type="email"  name="email" id="email" placeholder="Provide your email" value="<%= credentials.Email %>" class="<%= errors.email !=null ? 'current-error' : '' %>">
         <span class="error-display" ><%= errors.email %></span>
         <label for="name">Name:</label>
-        <input type="text" name="name" id="name" placeholder="Name" value="<%= credentials.name %>">
+        <input type="text" name="name" id="name" placeholder="Name" value="<%= credentials.Name %>" class="<%= errors.name !=null ? 'current-error' : '' %>">
         <span class="error-display"><%= errors.name %></span>
         <label for="surname" >Surname:</label>
-        <input type="text" name="surname" id="surname" placeholder="Surname" value="<%= credentials.surname %>">
+        <input type="text" name="surname" id="surname" placeholder="Surname" value="<%= credentials.Surname %>" class="<%= errors.surname !=null ? 'current-error' : '' %>">
         <span class="error-display"><%= errors.surname %></span>
         <label for="type_of_user">Medical type of user:</label>
-        <select name="type_of_user" id="type_of_user">
+        <select name="type_of_user" id="type_of_user" class="<%= errors.type_of_user !=null ? 'current-error' : '' %>">
             <option value="nurse">Nurse</option>
             <option value="doctor">Doctor</option>
             <option disabled selected value >Select an option</option>
         </select>
         <span id="type_of_user_error" class="error-display"><%= errors.type_of_user %></span>
         <label for="initial_password">New Password:</label>
-        <input type="password" name="initial_password" id="initial_password" placeholder="Password">
+        <input type="password" name="initial_password" id="initial_password" placeholder="Password" class="<%= errors.initial_password !=null ? 'current-error' : '' %>">
         <span class="error-display"><%= errors.initial_password %></span>
         <label for="repeat_password">Repeat Password:</label>
-        <input type="password" name="repeat_password" id="repeat_password" placeholder="Repeat Password">
+        <input type="password" name="repeat_password" id="repeat_password" placeholder="Repeat Password" class="<%= errors.repeat_password !=null ? 'current-error' : '' %>">
         <span class="error-display"><%= errors.repeat_password %></span>
         <button name="input" type="submit" id="send">Send</button>
-        <span id="summary_error" class="error-display"><%= Object.keys(errors).length > 0 ? 'Form contains errors' : '' %></span>
+        <span id="summary_error" class="error-display"><%= Object.keys(errors).length > 0 ? 'Form contains Errors!' : '' %></span>
     </form>
     <% if (Object.keys(errors).length < 1 && Object.keys(credentials).length > 1) { %>
     <table>

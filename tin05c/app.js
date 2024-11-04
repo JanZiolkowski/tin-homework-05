@@ -8,6 +8,7 @@ var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 //import my formRouter
 var formRouter = require('./routes/form');
+var calculatorRouter = require('./routes/calculator');
 
 var app = express();
 
@@ -24,7 +25,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 
  //From tutorial
 app.use('/tutorial', usersRouter);
-
+app.use('/calculator',calculatorRouter)
 app.use('/',formRouter);
 
 //Before 404 there should be all logic

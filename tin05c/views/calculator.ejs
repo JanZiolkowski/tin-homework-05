@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheets/base.css">
+    <link rel="stylesheet" href="stylesheets/scrollbar.css">
+    <title>Welcome to Calculator!</title>
+</head>
+<body>
+    <header>Please input two number and operator representing proper operation (+*-/)</header>
+    <form method="post" action="/calculator">
+        <label>
+            1st Parameter:
+            <input type="number" name="param1" step="any" >
+        </label>
+        <label>
+            Operand:
+            <input type="text" name="operand">
+        </label>
+        <label>
+            2nd Parameter:
+            <input type="number" name="param2" step="any" >
+        </label>
+        <button type="submit">Evaluate</button>
+    </form>
+    <% if (Object.keys(result).length===2){ %>
+        <p>
+            <%= result["operation_string"] + result["result"]%>
+        </p>
+    <% }%>
+</body>
+</html>

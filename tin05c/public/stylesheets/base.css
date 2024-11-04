@@ -1,0 +1,33 @@
+body{
+    overflow: auto; /* Adds scroll bar for the page*/
+    min-height: 98vh; /*Why i need my view height to be 98 not to have a scroll bar?*/
+    background: linear-gradient(180deg,#EAF2FE,lightblue);
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 14px;
+    color: rgb(67, 0, 0);
+    display: flex;
+    flex-direction: column;
+    align-items: center; /*vertical alignment*/
+    justify-content: flex-start; /*horizontal alignment*/
+}
+body > *, form > * {
+    margin: 10px 10px 10px 10px;
+}
+li,h2{
+    color: red;
+    font-weight: bold;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+button{
+    align-self: center ;
+    border-radius: 110px;
+    text-align: center;
+}
+button:hover{
+
+}

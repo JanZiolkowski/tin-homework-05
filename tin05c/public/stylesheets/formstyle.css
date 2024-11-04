@@ -43,6 +43,9 @@ input, select {
     padding: 10px 20px;
     text-align: center;
     font-size: 1.02rem;
+    border-width: 2px;
+    border-radius: 5px;
+    border-color: darkblue;
 }
 
 button {
@@ -87,10 +90,12 @@ table{
 
 .current-error{
     border-color: red;
+    border-width: 2px;
 }
 
 span.error-display{
     color: darkred;
     font-weight: bold;
     padding: 5px;
+    font-size: 1.1em;
 }

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheets/base.css">
+    <link rel="stylesheet" href="stylesheets/calculator.css" >
+    <link rel="stylesheet" href="stylesheets/scrollbar.css">
+    <title>Calculator Error!</title>
+</head>
+<body>
+    <h2>Errors:</h2>
+    <ol>
+    <% for (var error in errors) {%>
+        <li><%= errors[error] %></li>
+        <%}%>
+    </ol>
+    <form method="get" action="/calculator">
+    <button type="submit">Return</button>
+    </form>
+</body>
+</html>

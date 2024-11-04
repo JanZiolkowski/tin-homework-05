@@ -28,16 +28,16 @@ const afterSending = (req,res)=> {
         result["operation_string"]= "Final equation\t" +param1 + operand + param2 + " = "
         switch (operand){
             case "+":
-                result["result"]=param1+param2;
+                result["result"]=new Number(param1)+new Number(param2);
                 break;
             case "*":
-                result["result"]=param1*param2;
+                result["result"]=new Number(param1)*new Number(param2);
                 break;
             case "-":
-                result["result"]=param1-param2;
+                result["result"]=new Number(param1)-new Number(param2);
                 break;
             case "/":
-                result["result"]=param1/param2;
+                result["result"]=new Number(param1)/new Number(param2);
                 break;
         }
         res.render('calculator',{result});

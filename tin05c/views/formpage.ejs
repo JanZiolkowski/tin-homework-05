@@ -26,7 +26,7 @@
         <span class="error-display"><%= errors.surname %></span>
         <label for="type_of_user">Medical type of user:</label>
         <select name="type_of_user" id="type_of_user" class="<%= errors.type_of_user !=null ? 'current-error' : '' %>">
-            <option value="nurse">Nurse</option>
+            <option value="nurse">Nurse</option> // tutaj dopasowywaje selectea tez z ternary operator
             <option value="doctor">Doctor</option>
             <option disabled selected value >Select an option</option>
         </select>
